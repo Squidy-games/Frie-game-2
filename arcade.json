@@ -1,0 +1,30 @@
+{
+	"name": "The frie game",
+	"version": "1.0.0.0",
+	"description": "",
+	"id": "",
+	"unique-id": "2x1efjyy6l2",
+	"viewport-width": 854,
+	"viewport-height": 480,
+	"author": "",
+	"email": "",
+	"website": "",
+	"orientations": "landscape",
+	"c2version": "244",
+	"c3version": "r466",
+	"ife": true,
+	"used-plugins": [
+		"Sprite",
+		"Button",
+		"Shape3D",
+		"Text",
+		"Audio",
+		"SpeechSynthesis",
+		"Particles"
+	],
+	"used-behaviors": [
+		"Platform",
+		"scrollto",
+		"solid"
+	]
+}
